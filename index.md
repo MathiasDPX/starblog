@@ -24,15 +24,6 @@ Here's some projects I'm proud of:
 > [GitHub](https://github.com/MathiasDPX/archivetube) [Demo](https://yt.mathiasd.fr/)
 {: type="project" style="border-left-color: #FF0033"}
 
-> ## jekyll-hackclub
-> ![jekyll-hackclub icon](./assets/images/projects/jekyll-hackclub.svg)
->
-> Jekyll plugin to mention Slack users or channels. You can also query users.info api endpoints to retrieve raw informations like userid or avatar. It also add an Slack emoji resolver
-> 
-> [GitHub](https://github.com/MathiasDPX/jekyll-hackclub) [Demo](https://mathiasdpx.github.io/jekyll-hackclub/) [Gem](https://rubygems.org/gems/jekyll-hackclub)
-{: type="project" style="border-left-color: #ED3850"}
-
-
 > ## GH-DOOM
 > ![GH-DOOM's profile picture](./assets/images/projects/gh-doom.jpg)
 >
@@ -41,7 +32,16 @@ Here's some projects I'm proud of:
 > [GitHub](https://github.com/GH-DOOM/DOOM64) [Demo video](https://www.youtube.com/watch?v=OPmpIwJ8uDY)
 {: type="project" style="border-left-color: #FFDF0D"}
 
+> ## Babarcode
+> ![Babarcode thumbnail](./assets/images/projects/babarcode.jpg)
+>
+> Play Minecraft with a barcode reader, it read input sent by the reader and press the associated keys from a dictionnary. It is survival-friendly by having toggle keys for eating and breaking blocks however you need the mouse to move the camera around
+>
+> [GitHub](https://github.com/MathiasDPX/Babarcode) [Demo video](https://www.youtube.com/watch?v=cZzIax472Eg)
+{: type="project" style="border-left-color: #4DAB61"}
 
+
+<!--
 > ## CinéBrest
 > ![CinéBrest favicon](./assets/images/projects/cinebrest.svg)
 >
@@ -51,10 +51,12 @@ Here's some projects I'm proud of:
 > [GitHub](https://github.com/MathiasDPX/grainParisArt/tree/brest) [Demo](https://cinema.mathiasd.fr/)
 {: type="project" style="border-left-color: "#444CF7"}
 
-> ## Babarcode
-> ![Babarcode thumbnail](./assets/images/projects/babarcode.jpg)
+
+> ## jekyll-hackclub
+> ![jekyll-hackclub icon](./assets/images/projects/jekyll-hackclub.svg)
 >
-> Play Minecraft with a barcode reader, it read input sent by the reader and press the associated keys from a dictionnary. It is survival-friendly by having toggle keys for eating and breaking blocks however you need the mouse to move the camera around
->
-> [GitHub](https://github.com/MathiasDPX/Babarcode) [Demo video](https://www.youtube.com/watch?v=cZzIax472Eg)
-{: type="project" style="border-left-color: #4DAB61"}
+> Jekyll plugin to mention Slack users or channels. You can also query users.info api endpoints to retrieve raw informations like userid or avatar. It also add an Slack emoji resolver
+> 
+> [GitHub](https://github.com/MathiasDPX/jekyll-hackclub) [Demo](https://mathiasdpx.github.io/jekyll-hackclub/) [Gem](https://rubygems.org/gems/jekyll-hackclub)
+{: type="project" style="border-left-color: #ED3850"}
+-->

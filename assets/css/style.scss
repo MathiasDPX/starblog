@@ -201,21 +201,12 @@ body {
     position: relative;
 }
 
-#map, #labDiagramDiv {
+#map {
     width: 130%;
     left: -15%;
     height: 500px;
     margin-bottom: 1em;
     border-radius: 7px;
-}
-
-#labDiagramDiv {
-    height: 700px;
-    width: 100dvw;
-    max-width: 100dvw;
-    margin-left: calc(50% - 50dvw);
-    left: auto;
-    overflow: hidden;
 }
 
 .leaflet-popup-content {
